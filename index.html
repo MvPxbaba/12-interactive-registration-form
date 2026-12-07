@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intern Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" aria-label="Primary navigation">
+        <a href="#" class="nav-brand">BloomRix Portal</a>
+
+        <!-- Mobile menu toggle -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+        <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#registration">Registration</a></li>
+            <li><a href="#education">Education</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Header -->
+        <header class="page-header">
+            <h1>Intern Registration Form</h1>
+            <p>Welcome to our Internship Program. Please complete the form below.</p>
+        </header>
+
+        <!-- Registration Form -->
+        <section id="registration" class="form-card">
+            <!-- Status Badge -->
+            <span class="status-badge">Batch 2026 - Open</span>
+
+            <form id="registration-form" action="#" method="post" novalidate>
+                <!-- Personal Info -->
+                <fieldset class="form-section">
+                    <legend>Personal Information</legend>
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="fullname" class="required-label">Name:</label>
+                            <input type="text" id="fullname" name="full_name" class="form-control" placeholder="Enter your full name" autocomplete="name" minlength="3" required>
+                            <span class="error-message" id="fullname-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="email" class="required-label">Email:</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="example@example.com" autocomplete="email" required>
+                            <span class="error-message" id="email-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="phone" class="required-label">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+92 300-5555555" autocomplete="tel" pattern="^\+?[0-9\s\-]{10,16}$" required>
+                            <span class="error-message" id="phone-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="dob" class="required-label">Date of Birth:</label>
+                            <input type="date" id="dob" name="dob" class="form-control" required>
+                            <span class="error-message" id="dob-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address" class="required-label">Address:</label>
+                        <textarea id="address" name="address" class="form-control" rows="3" maxlength="200" placeholder="Enter your complete address" autocomplete="street-address" required></textarea>
+                        <div class="field-meta">
+                            <span class="error-message" id="address-error" aria-live="polite"></span>
+                            <span class="char-counter" id="address-counter" aria-live="polite">0 / 200</span>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Training Info -->
+                <fieldset class="form-section">
+                    <legend>Training Information</legend>
+
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="preference" class="required-label">Preferred Interview Time:</label>
+                            <input type="time" id="preference" name="preference" class="form-control" required>
+                            <span class="error-message" id="preference-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="month" class="required-label">Preferred Training Month:</label>
+                            <input type="month" id="month" name="month" class="form-control" required>
+                            <span class="error-message" id="month-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="week" class="required-label">Preferred Training Week:</label>
+                            <input type="week" id="week" name="week" class="form-control" required>
+                            <span class="error-message" id="week-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="milestone" class="required-label">Select Your Milestone:</label>
+                            <select id="milestone" name="milestone" class="form-control" required>
+                                <option value="" selected disabled>Select a milestone</option>
+                                <optgroup label="Learning Phase">
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate">Intermediate</option>
+                                    <option value="advanced">Advanced</option>
+                                </optgroup>
+                                <optgroup label="Development Phase">
+                                    <option value="frontend">Frontend Developer</option>
+                                    <option value="backend">Backend Developer</option>
+                                    <option value="fullstack">Fullstack Developer</option>
+                                </optgroup>
+                            </select>
+                            <span class="error-message" id="milestone-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Professional Info -->
+                <fieldset class="form-section">
+                    <legend>Professional Information</legend>
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="portfolio" class="required-label">Portfolio URL:</label>
+                            <input type="url" id="portfolio" name="portfolio" class="form-control" placeholder="https://example.com" required>
+                            <span class="error-message" id="portfolio-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="resume" class="required-label">Upload Resume:</label>
+                            <input type="file" id="resume" name="resume" class="form-control-file" accept=".pdf,.doc,.docx" required>
+                            <span class="error-message" id="resume-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="password" class="required-label">Create Password:</label>
+                            <input type="password" id="password" name="password" class="form-control" placeholder="Enter a strong password" autocomplete="new-password" minlength="8" required>
+                            <div class="password-strength" id="password-strength" aria-live="polite">
+                                <div class="strength-bar">
+                                    <span class="strength-fill" id="strength-fill"></span>
+                                </div>
+                                <span class="strength-text" id="strength-text">Strength: Not entered</span>
+                            </div>
+                            <span class="error-message" id="password-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="search">Search Your Skills:</label>
+                            <input type="search" id="search" name="search" class="form-control" placeholder="Search skills...">
+                            <span class="error-message" id="search-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-col">
+                            <label for="color">Preferred Color:</label>
+                            <input type="color" id="color" name="color" class="form-control-color" value="#0000ff">
+                            <span class="error-message" id="color-error" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-col">
+                            <label for="skill" class="required-label">Your Skill Level (1-10): <span id="skill-value" class="range-value">5</span></label>
+                            <input type="range" id="skill" name="skill" class="form-control-range" min="1" max="10" step="1" value="5" required>
+                            <span class="error-message" id="skill-error" aria-live="polite"></span>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Skills & Agreement -->
+                <fieldset class="form-section">
+                    <legend>Interests and Preferences</legend>
+
+                    <fieldset class="sub-fieldset">
+                        <legend class="sub-legend">Select Your Skills</legend>
+                        <div class="checkbox-group" id="skills-checkbox-group">
+                            <label class="checkbox-item" for="html">
+                                <input type="checkbox" id="html" name="skills" value="HTML"> HTML
+                            </label>
+                            <label class="checkbox-item" for="css">
+                                <input type="checkbox" id="css" name="skills" value="CSS"> CSS
+                            </label>
+                            <label class="checkbox-item" for="javascript">
+                                <input type="checkbox" id="javascript" name="skills" value="JavaScript"> JavaScript
+                            </label>
+                            <label class="checkbox-item" for="react">
+                                <input type="checkbox" id="react" name="skills" value="React"> React
+                            </label>
+                        </div>
+
+                        <div class="selected-skills-wrapper">
+                            <p class="selected-skills-label">Selected Skills (<span id="selected-skills-count">0</span>):</p>
+                            <ul id="selected-skills-list" class="skills-tag-list" aria-live="polite"></ul>
+                        </div>
+                        <span class="error-message" id="skills-error" aria-live="polite"></span>
+                    </fieldset>
+
+                    <div class="terms-group">
+                        <label class="checkbox-item" for="terms">
+                            <input type="checkbox" id="terms" name="terms" value="accepted" required>
+                            I accept the terms and conditions
+                        </label>
+                        <span class="error-message" id="terms-error" aria-live="polite"></span>
+                    </div>
+                </fieldset>
+
+                <!-- Additional Registration Information (Tabs using dataset) -->
+                <fieldset class="form-section" data-tabs="registration-info">
+                    <legend>Additional Registration Information</legend>
+                    <div class="tab-list" role="tablist" aria-label="Additional registration details">
+                        <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="tab-program" id="btn-tab-program" data-tab-target="tab-program">Program Guidelines</button>
+                        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-documents" id="btn-tab-documents" data-tab-target="tab-documents">Required Documents</button>
+                        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-schedule" id="btn-tab-schedule" data-tab-target="tab-schedule">Interview &amp; Timeline</button>
+                    </div>
+
+                    <div class="tab-panels">
+                        <div class="tab-panel is-active" id="tab-program" role="tabpanel" aria-labelledby="btn-tab-program" data-tab-panel="tab-program">
+                            <p>Interns are expected to attend daily standups, complete weekly milestones, and submit code reviews on time.</p>
+                        </div>
+                        <div class="tab-panel" id="tab-documents" role="tabpanel" aria-labelledby="btn-tab-documents" data-tab-panel="tab-documents" hidden>
+                            <p>Please upload an updated resume in PDF, DOC, or DOCX format and include an active portfolio or GitHub URL.</p>
+                        </div>
+                        <div class="tab-panel" id="tab-schedule" role="tabpanel" aria-labelledby="btn-tab-schedule" data-tab-panel="tab-schedule" hidden>
+                            <p>Shortlisted candidates will receive an interview confirmation within 3 business days based on their preferred time slot.</p>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Note: display:none hides without space, visibility:hidden hides but retains space -->
+                <div class="note-box">
+                    <p class="msg-visible">Note: Please double check your details before submitting.</p>
+                    <p class="msg-display-none">Hidden text via display:none</p>
+                    <p class="msg-visibility-hidden">Hidden text via visibility:hidden</p>
+                </div>
+
+                <!-- Dynamic Status & Success Message -->
+                <div id="form-status" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+                <!-- Action Buttons -->
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="btn-primary">Submit Registration</button>
+                    <button type="reset" id="reset-btn" class="btn-secondary">Reset Form</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Education Summary -->
+        <section id="education" class="table-card">
+            <h2>Education Summary</h2>
+
+            <div class="table-wrapper">
+                <table class="data-table">
+                    <caption>Summary of Academic Qualifications and Certifications</caption>
+                    <thead>
+                        <tr>
+                            <th>Degree</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>BS Information Technology</td>
+                            <td>Government Islamia Graduate College</td>
+                            <td>2024-2026</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>Full Stack Development</td>
+                            <td>NAVTTC</td>
+                            <td>2025</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>Azure AI Fundamentals</td>
+                            <td>Microsoft</td>
+                            <td>2026</td>
+                            <td>Completed</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="3">Total Qualifications</th>
+                            <td>3</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <p class="thank-you-note">
+                <small>Thank you for applying to our Internship Program.</small>
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+        <p><small>&copy; 2026 BloomRix. All rights reserved.</small></p>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <h2 id="modal-title">Confirm Registration</h2>
+                <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-summary">
+                <!-- Dynamically populated by JavaScript -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="modal-cancel-btn" class="btn-secondary" data-modal-close>Cancel</button>
+                <button type="button" id="modal-confirm-btn" class="btn-primary">Confirm &amp; Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
